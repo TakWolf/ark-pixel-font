@@ -97,7 +97,7 @@ def test_padding_size_rules(
         name_key = parts[1]
         flavors = parts[2:]
         flavor = flavors[0] if flavors else None
-        glyph_file = contexts[glyph_scope][name_key].get(flavor, None)
+        glyph_file = contexts[glyph_scope][name_key].get(flavor)
 
         assert glyph_file is not None, f'[{font_size}px] invalid file-id in padding size rules: {file_id!r}, referenced glyph variant does not exist'
         assert glyph_file.flavors == flavors, f'[{font_size}px] incorrect flavors in padding size rules: {file_id!r}, expected {glyph_file.flavors!r}, got {flavors!r}'
@@ -109,7 +109,7 @@ def test_padding_size_rules(
         name_key = parts[1]
         flavors = parts[2:]
         flavor = flavors[0] if flavors else None
-        glyph_file = contexts[glyph_scope][name_key].get(flavor, None)
+        glyph_file = contexts[glyph_scope][name_key].get(flavor)
 
         assert glyph_file is not None, f'[{font_size}px] invalid file-id in padding size rules: {file_id!r}, referenced glyph variant does not exist'
         assert glyph_file.flavors == flavors, f'[{font_size}px] incorrect flavors in padding size rules: {file_id!r}, expected {glyph_file.flavors!r}, got {flavors!r}'
@@ -156,7 +156,7 @@ def test_metric_size_rules(
         name_key = parts[1]
         flavors = parts[2:]
         flavor = flavors[0] if flavors else None
-        glyph_file = contexts[glyph_scope][name_key].get(flavor, None)
+        glyph_file = contexts[glyph_scope][name_key].get(flavor)
 
         assert glyph_file is not None, f'[{font_size}px] invalid file-id in metric size rules: {file_id!r}, referenced glyph variant does not exist'
         assert glyph_file.flavors == flavors, f'[{font_size}px] incorrect flavors in metric size rules: {file_id!r}, expected {glyph_file.flavors!r}, got {flavors!r}'
